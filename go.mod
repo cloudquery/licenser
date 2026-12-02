@@ -1,6 +1,6 @@
 module github.com/cloudquery/licenser
 
-go 1.27.2
+go 1.27.4
 
 require (
 	github.com/gkampitakis/go-snaps v0.5.26
